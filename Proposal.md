@@ -21,6 +21,7 @@ It offers 3 themes.
 
 ### **Diary             Study             Exercise**
 <여기다가 다이어리, 스터디, 운동 아이콘 넣기>
+![image](https://user-images.githubusercontent.com/33217962/38013967-ff26a10c-32a1-11e8-9bb3-e96770e484b4.png)
 
 ## DIARY
 You can write diary with **Picture & Writing, Drawing & Writing**
