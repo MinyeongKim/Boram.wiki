@@ -33,7 +33,7 @@ You can write diary with **Picture & Writing, Drawing & Writing**
 
 ## EXERCISE
 1. Set the goal of burning calories
-2. You can select exercise type: Run, Squad, Plank
+2. You can select exercise type: Run, Squat, Plank
 3. When you start the exercise, record the time and number
 
 * Run: When you start to run, app will record the time and moving distance
