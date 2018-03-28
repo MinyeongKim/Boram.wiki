@@ -17,7 +17,7 @@ So We will make an app for your habit. It is....
 # 2. About 'HI-HABBIT'
 
 ***
-It offers 3 themes.
+This offers 3 themes.
 
 ### **Diary / Study / Exercise**
 ![image](https://user-images.githubusercontent.com/33217962/38014049-3260f414-32a2-11e8-8c6c-2d91e225d1d0.png)
@@ -31,7 +31,7 @@ You can write diary with **Picture & Writing, Drawing & Writing**
 3. Record your study time through pause, play, finish button
 4. You can check how long did you studied and whether or not you have reached your goal
 
-## Exercise
+## EXERCISE
 1. Set the goal of burning calories
 2. You can select exercise type: Run, Squad, Plank
 3. When you start the exercise, record the time and number
