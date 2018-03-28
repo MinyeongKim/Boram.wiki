@@ -20,8 +20,7 @@ So We will make an app for your habit. It is....
 It offers 3 themes.
 
 ### **Diary             Study             Exercise**
-<여기다가 다이어리, 스터디, 운동 아이콘 넣기>
-![image](https://user-images.githubusercontent.com/33217962/38013967-ff26a10c-32a1-11e8-9bb3-e96770e484b4.png)
+![image](https://user-images.githubusercontent.com/33217962/38014049-3260f414-32a2-11e8-8c6c-2d91e225d1d0.png)
 
 ## DIARY
 You can write diary with **Picture & Writing, Drawing & Writing**
@@ -55,6 +54,11 @@ You can write diary with **Picture & Writing, Drawing & Writing**
 
 # 4. Timeline
 ***
+![image](https://user-images.githubusercontent.com/33217962/38014172-ba8a973c-32a2-11e8-9503-08297ab6edf2.png)
+![image](https://user-images.githubusercontent.com/33217962/38014205-d9027518-32a2-11e8-825f-a38ce47a46fd.png)
+![image](https://user-images.githubusercontent.com/33217962/38014286-27c9d308-32a3-11e8-871a-cb945ac66534.png)
+
 
 # 5. Role
 ***
+![image](https://user-images.githubusercontent.com/33217962/38014325-4c0f6a52-32a3-11e8-9e10-d56fa38a20e3.png)
