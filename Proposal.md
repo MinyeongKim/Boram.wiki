@@ -28,7 +28,7 @@ You can write diary with **Picture & Writing, Drawing & Writing**
 ## STUDY
 1. Set the goal time to study
 2. When you start to study, start the stopwatch inside the app
-3. Record your study time through pause, playy, finish button
+3. Record your study time through pause, play, finish button
 4. You can check how long did you studied and whether or not you have reached your goal
 
 ## Exercise
@@ -44,6 +44,13 @@ You can write diary with **Picture & Writing, Drawing & Writing**
 
 # 3. Key features
 ***
+1. Hi-HABbit offers 3 practical theme: diary, study, and exercise.
+2. Before you go to bed, you can check the achievement rate.
+   This will help you form a habit.
+3. In the application, you can see a rabbit character.
+   If you stay active, you can raise the level of the rabbit.
+4. If you are not fully active, you will be notified.
+
 
 # 4. Timeline
 ***
