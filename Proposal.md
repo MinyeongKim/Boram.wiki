@@ -41,3 +41,12 @@ You can write diary with **Picture & Writing, Drawing & Writing**
 
 4. After exercising, you can check how many calories you burn, and  how close you are to your target calories
 
+
+# 3. Key features
+***
+
+# 4. Timeline
+***
+
+# 5. Role
+***
