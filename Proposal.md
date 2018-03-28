@@ -17,7 +17,7 @@ So We will make an app for your habit. It is....
 # 2. About 'HI-HABBIT'
 
 ***
-This offers 3 themes.
+This offers three themes.
 
 ### **Diary / Study / Exercise**
 ![image](https://user-images.githubusercontent.com/33217962/38014049-3260f414-32a2-11e8-8c6c-2d91e225d1d0.png)
