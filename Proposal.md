@@ -1,7 +1,5 @@
 # 1. Idea motivation
 ***
-<습관보다 강한 것은 없다 사진 넣을가?>
-
 Have you ever heard that **' Nothin is stronger than habit '**?
 
 We realize the importance of habit, but we don't develop it very well.
@@ -9,7 +7,7 @@ We realize the importance of habit, but we don't develop it very well.
 So We will make an app for your habit. It is....
 
 ### HI-HABbit
-<우리 토끼 캐릭터 넣기>
+![image](https://user-images.githubusercontent.com/33217962/38014730-9b2c3b14-32a4-11e8-857d-5e2a61730c61.png)
 ***
 .
 
@@ -56,7 +54,7 @@ You can write diary with **Picture & Writing, Drawing & Writing**
 ***
 ![image](https://user-images.githubusercontent.com/33217962/38014172-ba8a973c-32a2-11e8-9503-08297ab6edf2.png)
 ![image](https://user-images.githubusercontent.com/33217962/38014205-d9027518-32a2-11e8-825f-a38ce47a46fd.png)
-![image](https://user-images.githubusercontent.com/33217962/38014286-27c9d308-32a3-11e8-871a-cb945ac66534.png)
+![image](https://user-images.githubusercontent.com/33217962/38014704-8a70b386-32a4-11e8-9583-c5de7e26594e.png)
 
 
 # 5. Role
