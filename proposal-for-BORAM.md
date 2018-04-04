@@ -36,8 +36,9 @@ You can make a habit by yourself or with other people.
 ## With someone who want to make a habit as yours
 1. Set a habit that you want to make.
 2. Select category that corresponds with your habit.
-3. **Someone who want to make a habit as your** will check your status.
-4. This result will be reflected in your achievement rate.<br>
+3. The application will recommend someone new who has a similar goal with you.
+4. **Someone who want to make a habit as your** will check your status.
+5. This result will be reflected in your achievement rate.<br>
 *You also have to check opponent's status.
 
 <b>You can check your achievement rate by growth of tree or the process of organizing a tree.<b>
@@ -48,21 +49,19 @@ You can make a habit by yourself or with other people.
 
 # 3. Key features
 ***
-1. Hi-HABbit offers 3 practical theme: diary, study, and exercise.
-2. Before you go to bed, you can check the achievement rate.
-   This will help you form a habit.
-3. In the application, you can see a rabbit character.
-   If you stay active, you can raise the level of the rabbit.
-4. If you are not fully active, you will be notified.
+1. BORAM offers 3 themes: Alone / With friend / With someone who want to make a habit as yours
+2. You check your achievement status or other people check your achievement status.
+3. You can see the degree of achievement. This is expressed as a change in the tree.
+
 
 
 # 4. Timeline
 ***
-![image](https://user-images.githubusercontent.com/33217962/38014172-ba8a973c-32a2-11e8-9503-08297ab6edf2.png)
-![image](https://user-images.githubusercontent.com/33217962/38014205-d9027518-32a2-11e8-825f-a38ce47a46fd.png)
-![image](https://user-images.githubusercontent.com/33217962/38014704-8a70b386-32a4-11e8-9583-c5de7e26594e.png)
+![image](https://user-images.githubusercontent.com/33217962/38321676-325b7e86-3873-11e8-911b-a6db11cbcc3d.png)
+![image](https://user-images.githubusercontent.com/33217962/38321727-5bf42f54-3873-11e8-8224-6442b42ca4ac.png)
+![image](https://user-images.githubusercontent.com/33217962/38321777-7918b7e4-3873-11e8-877d-a17e558d42a5.png)
 
 
 # 5. Role
 ***
-![image](https://user-images.githubusercontent.com/33217962/38014325-4c0f6a52-32a3-11e8-9e10-d56fa38a20e3.png)
+![image](https://user-images.githubusercontent.com/33217962/38321825-9b484258-3873-11e8-9e9a-3031e43a1d5d.png)
