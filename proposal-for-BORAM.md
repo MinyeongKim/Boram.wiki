@@ -18,7 +18,7 @@ This is something that can be seen and stimulated.<br>
 You can make a habit by yourself or with other people.
 
 ### **Alone / With friend / With someone who want to make a habit as yours**
-![image](https://user-images.githubusercontent.com/33217962/38322088-60372c8c-3874-11e8-83a2-0142c3998654.png)
+![image](https://user-images.githubusercontent.com/33217962/38322135-88191dbe-3874-11e8-8fbf-539d6483102e.png)
 
 ## Alone
 1. Set a habit that you want to make.
