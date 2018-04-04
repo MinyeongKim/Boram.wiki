@@ -1,3 +1,3 @@
-# Boram
-Welcome to the Boram wiki!
+# BORAM
+Welcome to BORAM wiki!
 
