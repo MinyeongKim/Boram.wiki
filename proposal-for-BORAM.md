@@ -18,10 +18,7 @@ This is something that can be seen and stimulated.<br>
 You can make a habit by yourself or with other people.
 
 ### **Alone / With friend / With someone who want to make a habit as yours**
-![image](https://user-images.githubusercontent.com/33217962/38320330-44fb3e2c-386f-11e8-832f-b0a30196632e.png)
-![image](https://user-images.githubusercontent.com/33217962/38320442-890d6630-386f-11e8-97f6-05d508a3003f.png)
-![image](https://user-images.githubusercontent.com/33217962/38320478-a05d61fa-386f-11e8-83e8-887b67573ecb.png)
-
+![image](https://user-images.githubusercontent.com/33217962/38322088-60372c8c-3874-11e8-83a2-0142c3998654.png)
 
 ## Alone
 1. Set a habit that you want to make.
@@ -41,7 +38,7 @@ You can make a habit by yourself or with other people.
 5. This result will be reflected in your achievement rate.<br>
 *You also have to check opponent's status.
 
-<b>You can check your achievement rate by growth of tree or the process of organizing a tree.<b>
+##<b>You can check your achievement rate by growth of tree or the process of organizing a tree.<b>
 - A habit what you want to make: a tree will grow from a bud to a large tree.<br>
 - A habit what we want to correct: the withered leaves on the tree will fall off.
 
